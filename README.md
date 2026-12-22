@@ -7,7 +7,7 @@ and a **tailored cover letter**. It runs entirely on free tools (Groq or Gemini 
 
 **Live demo:** https://job-application-copilot-sf86ffmrusr7uusoctmbn2.streamlit.app/
 
-<!-- Add a screenshot or GIF here: ![demo](docs/demo.gif) -->
+![Job Application Copilot start screen](docs/demo.png)
 
 ## Why this project
 Most LLM demos stop at "call an API". This one focuses on what makes LLM apps trustworthy:
